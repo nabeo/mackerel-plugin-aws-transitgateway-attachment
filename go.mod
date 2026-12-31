@@ -1,6 +1,6 @@
 module github.com/nabeo/mackerel-plugin-aws-transitgateway-attachment
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.15.0
@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.17.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.16.0
 	github.com/mackerelio/go-mackerel-plugin v0.1.2
-	golang.org/x/text v0.28.0
+	golang.org/x/text v0.39.0
 )
 
 require (
